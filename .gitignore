@@ -3,8 +3,6 @@ __pycache__/
 *.py[codz]
 *$py.class
 
-.vscode
-
 # C extensions
 *.so
 
@@ -209,6 +207,7 @@ cython_debug/
 # .vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
+.vscode
 
 # Ruff stuff:
 .ruff_cache/
