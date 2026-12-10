@@ -1,1 +1,0 @@
-# zpevnik_app
