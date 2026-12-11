@@ -1,6 +1,6 @@
-NOTES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "B"]
+NOTES = ["C", "C#", "D", "D#", "E", "F", "F#", "G", "G#", "A", "A#", "H"]
 ALIASES = {
-    "H": "B",
+    "B": "H",
     "Db": "C#",
     "Eb": "D#",
     "Gb": "F#",
@@ -22,7 +22,3 @@ def transpose_note(note, semitones):
     return NOTES[new_index]
 
 print(transpose_note("C", 4))
-print(transpose_note("H", 1))
-
-print(transpose_note("H", 1))
-print(transpose_note("Db", 2))

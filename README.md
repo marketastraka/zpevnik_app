@@ -1,11 +1,21 @@
-# Aplikace na převod akordů
+# Aplication for transposition of chors
 
-Tato aplikace transponuje akordy
+This app transpose chords
 
-Zatím je projekt WIP
+So far it can only transpose one chord to another. It works primarily in Czech system (for example H instead of B) for outputs, but inputs can be in both systems.
 
-## Spuštění
+## How it works
 
-Potřeba stáhnout transpose.py a to ve funkci napsat "akord" o kolik tónů je potřeba ho posunout: 
+download repository ('git clone link')
+run transpose.py (you should see "E" as an answer)
 
-```print(transpose_note("C", 4))```
+to run the code you should do from transpose import transpose_note
+
+example is written below
+
+```
+print(transpose_note("C", 4))
+```
+ This code returns "E"
+
+ ## Roadmap
